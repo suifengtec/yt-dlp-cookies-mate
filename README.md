@@ -2,6 +2,8 @@
 
 > Provides yt-dlp with a ready-to-use cookies.txt. When Chrome is open, it uses the "Extension + Bridge" online path; when Chrome is closed, it automatically falls back to the "Direct Cookie Database Read" offline path.
 
+[English](./README.md) | [简体中文](./README_ZH.md)
+
 ---
 
 ## 1. System Components
@@ -254,3 +256,9 @@ keeping the copy with the latest expiry; session cookies are treated as expiring
 `chrome-cookie-shared/protocol` defines the message types between the Bridge and the extension:
 `getCookies` / `cookiesResponse` / `error` / `ping` / `pong` / `ack`,
 ensuring the fields on both ends stay in sync and drift is avoided.
+
+## 9. Acknowledgments
+
+The [original author](https://github.com/kairi003) of [Get-cookies.txt-LOCALLY](https://github.com/kairi003/Get-cookies.txt-LOCALLY);
+
+All contributors of [yt-dlp](https://github.com/yt-dlp/yt-dlp).
